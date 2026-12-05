@@ -1,0 +1,37 @@
+{
+  "name": "depenseko",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "test": "node --experimental-vm-modules --test tests/*.test.mjs",
+    "check": "./scripts/check.sh",
+    "android:sync": "npm run build && cap sync android",
+    "android:open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor-community/sqlite": "^7.0.0",
+    "@capacitor/android": "^7.2.0",
+    "@capacitor/core": "^7.2.0",
+    "@heroicons/vue": "^2.2.0",
+    "chart.js": "^4.4.9",
+    "sql.js": "^1.13.0",
+    "sweetalert2": "^11.21.0",
+    "vue": "^3.2.13",
+    "vue-i18n": "^9.14.4",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.2.0",
+    "@vue/cli-service": "~5.0.0",
+    "autoprefixer": "^10",
+    "postcss": "^8",
+    "tailwindcss": "^3"
+  },
+  "description": "Gestion locale de budgets, dépenses et revenus avec Vue et Capacitor.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22 <23"
+  }
+}
